@@ -1,6 +1,6 @@
 # KoronaKiller
 
-A side-scrolling 2D game about the Covid-19 pandemic, built in Python and Pygame by a team of three (Dai Ngo Tan, Lily Li and Divya Lidder) inside the 48 hours of Uncommon Hacks 2021. The submission is on [Devpost](https://devpost.com/software/koronakiller).
+A side scrolling 2D game about the Covid-19 pandemic, built in Python and Pygame by a team of three (Dai Ngo Tan, Lily Li and Divya Lidder) inside the 48 hours of Uncommon Hacks 2021. The submission is on [Devpost](https://devpost.com/software/koronakiller).
 
 ![Main menu](docs/menu.png)
 
